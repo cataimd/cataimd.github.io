@@ -1,29 +1,46 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>cataimd · 项目</title><style>
+<title>小猫咪 · 项目播客</title><style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f5f5f3;color:#111}
-.wrap{max-width:760px;margin:0 auto;padding:48px 20px 80px}
-h1{font-size:40px;margin:0 0 8px}.sub{color:#666;margin:0 0 40px}
-.card{background:#fff;border-radius:20px;padding:24px;margin-bottom:16px;display:flex;gap:18px;align-items:flex-start}
-.icon{width:64px;height:64px;border-radius:16px;background:#fff;border:1px solid #eee;flex:none;display:flex;flex-direction:column;justify-content:center;padding:0 14px;gap:7px}
-.icon i{display:block;height:6px;border-radius:3px;background:#111}.icon i:last-child{width:55%;position:relative}
-.icon i:last-child:after{content:"";position:absolute;right:-16px;top:0;width:6px;height:6px;border-radius:50%;background:#111}
-h2{margin:0 0 6px;font-size:20px}.meta{color:#888;font-size:13px;margin-bottom:8px}p{margin:0;color:#444;line-height:1.6}
-.btn{display:inline-block;margin-top:14px;background:#111;color:#fff;text-decoration:none;padding:10px 22px;border-radius:999px;font-size:14px}
-.ghost{background:#fff;color:#111;border:1px solid #ddd;margin-left:8px}
+.wrap{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+.logo{width:72px;height:72px;border-radius:18px;background:#fff;border:1px solid #eee;display:flex;flex-direction:column;justify-content:center;padding:0 16px;gap:8px;margin-bottom:20px}
+.logo i{display:block;height:7px;border-radius:4px;background:#111}.logo i:last-child{width:55%;position:relative}
+.logo i:last-child:after{content:"";position:absolute;right:-18px;top:0;width:7px;height:7px;border-radius:50%;background:#111}
+h1{font-size:44px;margin:0 0 8px;letter-spacing:-1px}.sub{color:#666;margin:0 0 8px;line-height:1.6}
+.links{margin:16px 0 40px}.links a{color:#111;margin-right:18px;font-size:14px}
+.sec{font-size:13px;color:#999;letter-spacing:2px;margin:36px 0 14px}
+.latest{background:#111;color:#fff;border-radius:24px;padding:28px}
+.latest .ep{color:#aaa;font-size:13px}.latest h2{margin:8px 0;font-size:26px}.latest p{color:#ccc;line-height:1.6;margin:0}
+.btn{display:inline-block;margin-top:18px;background:#fff;color:#111;text-decoration:none;padding:11px 24px;border-radius:999px;font-size:14px;font-weight:600}
+.card{background:#fff;border-radius:20px;padding:22px 24px;margin-bottom:12px}
+.appicon{width:56px;height:56px;border-radius:14px;border:1px solid #eee;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 12px;gap:6px;float:left;margin-right:16px}
+.appicon i{display:block;height:5px;border-radius:3px;background:#111}.appicon i:last-child{width:55%;position:relative}.appicon i:last-child:after{content:"";position:absolute;right:-13px;top:0;width:5px;height:5px;border-radius:50%;background:#111}
+.noteicon{width:56px;height:56px;border-radius:14px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;float:left;margin-right:16px}
+.epnum{font-size:13px;color:#999;font-weight:700;margin-bottom:6px}
+.card h3{margin:0 0 4px;font-size:18px}.meta{color:#888;font-size:13px}.card p{margin:6px 0 0;color:#555;line-height:1.55;font-size:14px}
+.dl{display:inline-block;margin-top:14px;background:#111;color:#fff;text-decoration:none;padding:9px 22px;border-radius:999px;font-size:13px}
+.log{background:#fff;border-radius:20px;padding:8px 24px}
+.log div{padding:14px 0;border-bottom:1px solid #f0f0ee;font-size:14px;color:#444}.log div:last-child{border:0}
+.log b{color:#111}.log span{color:#999;margin-right:10px}
 footer{color:#999;font-size:13px;text-align:center;margin-top:48px}
-@media(prefers-color-scheme:dark){body{background:#111;color:#f5f5f3}.card{background:#1c1c1c}p{color:#bbb}.ghost{background:#1c1c1c;color:#f5f5f3;border-color:#333}}
+@media(prefers-color-scheme:dark){body{background:#111;color:#f5f5f3}.card,.log{background:#1c1c1c}.card p,.log div{color:#bbb}.log div{border-color:#2a2a2a}.log b{color:#fff}.links a{color:#f5f5f3}.dl{background:#f5f5f3;color:#111}.latest{background:#f5f5f3;color:#111}.latest p{color:#555}.latest .ep{color:#888}.btn{background:#111;color:#fff}}
 </style></head><body><div class="wrap">
-<h1>cataimd</h1><p class="sub">做一些自己想用的小工具。项目像单集一样更新，点下载就能用。</p>
+<h1>小猫咪</h1><p class="sub">做一些自己想用的小工具。<br>项目像播客一样一期一期更新，点下载就能用。</p>
 
-<div class="card"><div class="icon"><i></i><i></i><i></i></div><div>
-<h2>Catboard 输入法</h2><div class="meta">Android · v0.2.9 · 2026-12-26</div>
-<p>离线语音识别（X-ASR / SenseVoice 点击下载）、云端识别、AI 自动整理听写、邮箱联想。基于 Mochi IME 增量修改。</p>
-<a class="btn" href="https://github.com/cataimd/catboard/releases">下载 APK</a><a class="btn ghost" href="https://github.com/cataimd/catboard">GitHub</a></div></div>
 
-<div class="card"><div class="icon"><i></i><i></i><i></i></div><div>
-<h2>cataimd 笔记</h2><div class="meta">Android · Kotlin · 开源</div>
-<p>纯本地、离线优先的 Markdown 笔记应用：标准 .md 文件存储、可选 AI 问答、WebDAV 备份，无账号、无广告、不收集数据。</p>
-<a class="btn" href="https://github.com/cataimd/cataimd/releases">下载</a><a class="btn ghost" href="https://github.com/cataimd/cataimd">GitHub</a></div></div>
+<div class="sec">最新一期</div>
+<div class="latest"><div class="ep">EP.02 · 2026-12-26 · Catboard v0.2.9</div>
+<h2>邮箱联想修好了</h2><p>拼音模式打 @ 也能推荐域名了。离线 X-ASR、DeepSeek ASR、AI 自动整理听写都在这一版。</p>
+<a class="btn" href="https://github.com/cataimd/catboard/releases">下载 APK</a></div>
 
-<footer>cataimd.github.io · 用 GitHub Pages 免费托管</footer>
+<div class="sec">全部项目</div>
+<div class="card"><div class="appicon"><i></i><i></i><i></i></div><div class="epnum">EP.02</div><div><h3>Catboard 输入法</h3><div class="meta">Android · v0.2.9</div><p>离线语音识别、云端识别、AI 自动整理、邮箱联想。基于 Mochi IME 改编的拓展版。</p></div><a class="dl" href="https://github.com/cataimd/catboard/releases">下载</a></div>
+<div class="card"><img src="data:image/png;base64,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" style="width:56px;height:56px;border-radius:14px;float:left;margin-right:16px"><div class="epnum">EP.01</div><div><h3>cataimd 笔记</h3><div class="meta">Android · 开源</div><p>纯本地 Markdown 笔记，可选 AI 问答、WebDAV 备份，无账号无广告。</p></div><a class="dl" href="https://github.com/cataimd/cataimd/releases">下载</a></div>
+
+<div class="sec">更新日志</div>
+<div class="log">
+<div><span>12-26</span><b>Catboard v0.2.9</b> 修复邮箱联想拼音模式不显示</div>
+<div><span>12-26</span><b>Catboard v0.2.8</b> 首个公开版本，网站上线</div>
+<div><span>12-13</span><b>cataimd 笔记</b> 更新</div>
+</div>
+<footer><a href="https://github.com/cataimd" style="color:inherit">GitHub 主页 →</a></footer>
 </div></body></html>
